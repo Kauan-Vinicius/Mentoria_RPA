@@ -1,0 +1,28 @@
+Missão 1: Apenas Delegar
+
+    Crie uma classe mãe chamada PizzaBase. O método construtor (__init__) dela deve receber e salvar dois atributos: tamanho e tipo_massa.
+    Crie uma classe filha chamada PizzaTradicional que herda de PizzaBase.
+    O desafio do aluno: A pizza tradicional não tem nenhum ingrediente secreto ou atributo novo. Faça o __init__ da PizzaTradicional receber tamanho e
+    tipo_massa e use o super() apenas para delegar a configuração dessas variáveis para a classe mãe.
+
+Missão 2: Estender (Delegar + Adicionar)
+
+    Aproveitando a mesma PizzaBase criada acima, crie uma nova classe filha chamada PizzaEspecial.
+    A pizza especial é mais elaborada. No seu construtor, ela precisa receber: tamanho, tipo_massa e um novo atributo exclusivo chamado ingrediente_premium.
+    O desafio do aluno: Use o super() para delegar o tamanho e tipo_massa para a mãe, e em seguida, retome o controle para estender o objeto,
+    salvando o atributo ingrediente_premium.
+    Adicione um método exclusivo chamado finalizar_pizza() que imprime "Adicionando [ingrediente_premium] por cima e enviando para entrega!".
+
+Missão 3: Fila MRO
+
+    Crie uma classe Carro com um método chamado abastecer() que imprime "O carro está abastecendo!".
+    Crie uma classe Carro Elétrico com um método chamado abastecer() que imprime "O carro elétrico está abastecendo!".
+    Crie uma classe VeiculoEletrico que herda de Carro e Carro Elétrico
+    O desafio do aluno: Crie um objeto da classe VeiculoEletrico e chame o método abastecer(). Qual mensagem é impressa? Por quê?
+    (Pense no que será impresso antes de testar, e depois teste para confirmar sua resposta. Pesquise sobre MRO - Method Resolution Order se tiver dúvidas).
+
+Missão 4: Fila MRO
+    Com a mesma estrutura de classes do exercício anterior (Carro, Carro Elétrico e VeiculoEletrico),
+    Add o método abastecer() em VeiculoEletrico, que imprime "O veículo elétrico está abastecendo!".
+    Qual mensagem será impressa ao chamar abastecer() em um objeto de VeiculoEletrico? Por quê?
+    (Pense no que será impresso antes de testar, e depois teste para confirmar sua resposta. Pesquise sobre MRO - Method Resolution Order se tiver dúvidas).
